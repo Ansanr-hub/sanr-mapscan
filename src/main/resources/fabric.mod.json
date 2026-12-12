@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "sanr_mapscan",
+  "version": "1.21.0",
+  "name": "Sanr Map Scan",
+  "description": "临时扩大玩家的区块加载范围，让客户端地图自动记录周围地形。",
+  "authors": [
+    "Ansanr"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ansanr.mapscan.SanrMapScan"
+    ],
+    "client": [
+      "com.ansanr.mapscan.client.SanrMapScanClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "sanr-mapscan.mixins.json",
+      "environment": "*"
+    },
+    {
+      "config": "sanr-mapscan.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.2 <26.3",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
