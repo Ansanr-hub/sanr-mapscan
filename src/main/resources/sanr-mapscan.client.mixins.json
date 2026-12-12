@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.ansanr.mapscan.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GuiMapMenuMixin",
+    "XaeroRegionMixin",
+    "ClientSendMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
